@@ -9,6 +9,10 @@ Hugmyndin er að safna gagnlegum klösum, scriptum, rútínum sem vinna með ken
 * C#
 * Python
 
+##Upplýsingar um kennitöluna
+[Þjóðskrá Íslands](http://www.skra.is/) gefur út kennitölur fyrir einskaklinga en [Fyrirtækjaskrá ríkisskattstjóra] gefur út kennitölur fyrir lögaðila(https://www.rsk.is/fyrirtaekjaskra/). Upplýsingar um kennitöluna eru aðgengilegastar á [íslensku wikipedia] (http://is.wikipedia.org/wiki/Kennitala). Einnig á [Þjóðskrá - Úthlutun kennitölu](http://www.skra.is/thjodskra/um-thjodskra-/um-kennitolur/) og [Reglugerð um úthltun kennitölu við skráningu í fyrirtækjaskrá](http://www.reglugerd.is/reglugerdir/eftir-raduneytum/fjarmalaraduneyti/nr/2211).
+
+
 #English abstract
 The Icelandic social security number is a public id used widely in the society for identifiying citizens within systems. It is the base for all governmental registration as well as financial services. It is even used by local vido rentals! [Icelandic National Register](http://www.skra.is/english/english/) is responsible for issuing and keeping the SSNs for all and everyone can get access to them via the institution.
 
