@@ -10,7 +10,7 @@ Hugmyndin er að safna gagnlegum klösum, scriptum, rútínum sem vinna með ken
 * Python
 
 ##Upplýsingar um kennitöluna
-[Þjóðskrá Íslands](http://www.skra.is/) gefur út kennitölur fyrir einskaklinga en [Fyrirtækjaskrá ríkisskattstjóra] gefur út kennitölur fyrir lögaðila(https://www.rsk.is/fyrirtaekjaskra/). Upplýsingar um kennitöluna eru aðgengilegastar á [íslensku wikipedia] (http://is.wikipedia.org/wiki/Kennitala). Einnig á [Þjóðskrá - Úthlutun kennitölu](http://www.skra.is/thjodskra/um-thjodskra-/um-kennitolur/) og [Reglugerð um úthltun kennitölu við skráningu í fyrirtækjaskrá](http://www.reglugerd.is/reglugerdir/eftir-raduneytum/fjarmalaraduneyti/nr/2211).
+[Þjóðskrá Íslands](http://www.skra.is/) gefur út kennitölur fyrir einskaklinga en [Fyrirtækjaskrá ríkisskattstjóra] (https://www.rsk.is/fyrirtaekjaskra/) gefur út kennitölur fyrir lögaðila. Upplýsingar um kennitöluna eru aðgengilegastar á [íslensku wikipedia] (http://is.wikipedia.org/wiki/Kennitala). Einnig á [Þjóðskrá - Úthlutun kennitölu](http://www.skra.is/thjodskra/um-thjodskra-/um-kennitolur/) og [Reglugerð um úthltun kennitölu við skráningu í fyrirtækjaskrá](http://www.reglugerd.is/reglugerdir/eftir-raduneytum/fjarmalaraduneyti/nr/2211).
 
 
 #English abstract
