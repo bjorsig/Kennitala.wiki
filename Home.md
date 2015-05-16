@@ -1,8 +1,6 @@
 #Íslenska kennitalan
 ##Kóðasafn um kennitöluna
-Íslenskir tölvugrúskarar hafa ekki grúskað lengi þegar þeir rekast á íslensku kennitöluna og þurfa að vesenast eitthvað með hana. Ég gegnum árin hafa alltof margir skrifað alltof mikið af allskonar rútínum í allskonar forritunarmálum til að vinna með kennitöluna. Þegar ég fann svo gamlan kóða C# og Python fannst mér tilvalið að bóna hann til og vonandi geta aðrir notað og kannski bætt við.
-
-Hugmyndin er að safna gagnlegum klösum, scriptum, rútínum sem vinna með kennitöluna. Öllum til ánægju og vonandi nokkurs gagns.
+Íslenskir tölvugrúskarar hafa ekki grúskað lengi þegar þeir rekast á íslensku kennitöluna og þurfa að vesenast eitthvað með hana. Ég gegnum árin hafa alltof margir skrifað alltof mikið af allskonar rútínum í allskonar forritunarmálum til að vinna með kennitöluna. Hugmyndin er að safna gagnlegum klösum, scriptum, rútínum sem vinna með kennitöluna. Öllum til ánægju og vonandi nokkurs gagns.
 
 ##Forritunarmál
 Í þessari repository eru núna kennitöluklasar í eftirtöldum forritunarmálum:
